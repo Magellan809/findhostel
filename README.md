@@ -38,3 +38,5 @@ HTML and CSS, hosted on GitHub Pages.
 - Student reviews
 
 Designed and built by Magellan Kwashigah.
+
+![FindHostel screenshot](screenshot.png)
