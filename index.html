@@ -104,6 +104,30 @@
       font-weight: bold;
       margin-top: 12px;
     }
+          body { padding-bottom: 90px; }
+    .status.full { background: #fff; color: #111; border: 2px solid #111; }
+    .whatsapp.disabled { background: #ccc; color: #666; }
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      background: #fff;
+      border-top: 2px solid #111;
+    }
+    .bottom-nav a {
+      flex: 1;
+      text-align: center;
+      padding: 10px 0;
+      text-decoration: none;
+      color: #111;
+      font-size: 22px;
+    }
+    .bottom-nav span { display: block; font-size: 13px; }
+    .bottom-nav .active { font-weight: bold; border-top: 4px solid #111; margin-top: -2px; }
       </style>
 </head>
 <body>
