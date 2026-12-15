@@ -16,7 +16,7 @@ I interviewed 2 students about how they found their hostels.
 
 - Both had to visit in person to learn anything useful.
 - One travelled to a hostel that was already full.
-- One paid an agent GH₵200 for directions and was pressured to decide fast.
+- One paid an agent just for directions and was pressured to decide fast.
 - One would not trust an online listing because of scammers.
 
 ## What the prototype shows
