@@ -179,25 +179,39 @@
     <a href="#">🔖<span>Saved</span></a>
     </nav>
  
-<div style="text-align:center; margin:12px;">
-  <button id="showAll">Show all</button>
-  <button id="showAvailable">Available only</button>
-</div>
-
 <script>
   const cards = document.querySelectorAll(".card");
+  const chips = document.querySelectorAll(".filters button");
+  const active = [];
 
-  document.getElementById("showAvailable").addEventListener("click", function () {
+  function applyFilters() {
     cards.forEach(function (card) {
-      if (card.textContent.includes("No rooms available")) {
-        card.style.display = "none";
-      }
+      let show = true;
+      active.forEach(function (name) {
+        if (!card.textContent.includes(name + " ✓")) {
+          show = false;
+        }
+      });
+      card.style.display = show ? "" : "none";
     });
-  });
+  }
 
-  document.getElementById("showAll").addEventListener("click", function () {
-    cards.forEach(function (card) {
-      card.style.display = "";
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      const name = chip.textContent.trim();
+      if (name !== "Water" && name !== "Light") return;
+
+      const i = active.indexOf(name);
+      if (i === -1) {
+        active.push(name);
+        chip.style.background = "#111";
+        chip.style.color = "#fff";
+      } else {
+        active.splice(i, 1);
+        chip.style.background = "";
+        chip.style.color = "";
+      }
+      applyFilters();
     });
   });
 </script>
