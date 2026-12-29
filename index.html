@@ -216,6 +216,7 @@ if (!card.textContent.toLowerCase().includes(text)) show = false;
       applyFilters();
     });
   });
+document.querySelector('input[type="search"]').addEventListener("input", applyFilters);
 </script>
 </body>
 </html>
