@@ -192,6 +192,8 @@
           show = false;
         }
       });
+const text = document.querySelector('input[type="search"]').value.toLowerCase();
+if (!card.textContent.toLowerCase().includes(text)) show = false;
       card.style.display = show ? "" : "none";
     });
   }
